@@ -17,4 +17,7 @@ Then "available" is contained in the class of the element with selector "entity-
 ```
 
 ### Sample regex's for step functions
+
+```javascript
 /^I navigate to \"([^\"]*)\"$/
+```
