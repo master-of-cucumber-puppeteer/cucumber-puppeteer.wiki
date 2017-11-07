@@ -16,7 +16,7 @@ And I click "#btn-login"
 Then "available" is contained in the class of the element with selector "entity-mini-card-container"
 ```
 
-### Sample regex's for step functions
+### Sample regex
 
 ```javascript
 /^I navigate to \"([^\"]*)\"$/
@@ -36,4 +36,12 @@ So that agents can contact a customer
 Given I am an agent on queue
 When I call a "customer" at "555-5555" on behalf of my queue
 Then my call is connected with the "customer" at "555-5555"
+```
+
+### Sample regex
+
+```javascript
+/^I am an agent on queue$/
+/^I call a \"([^\"]*)\" at \"([^\"]*)\"($| on behalf of my queue$)/
+/^then my call is connected with the \"([^\"]*)\" at \"([^\"]*)\"$/
 ```
