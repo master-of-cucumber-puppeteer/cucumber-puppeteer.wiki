@@ -15,3 +15,6 @@ And I type mypassword into #password
 And I click #btn-login
 Then "available" is contained in the class of the element with selector "entity-mini-card-container"
 ```
+
+### Sample regex's for step functions
+/^I navigate to \"([^\"]*)\"$/
