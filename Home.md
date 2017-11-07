@@ -24,3 +24,16 @@ Then "available" is contained in the class of the element with selector "entity-
 /^I click \"([^\"]*)\"$/
 /^\"([^\"]*)\" is contained in the class of the element with selector \"([^\"]*)\"$/
 ```
+
+## MVP goal feature 2
+
+```cucumber
+Feature: Agent makes a phone call
+As a product manager
+I want agents to be able to place phone calls with customers on behalf of a queue
+So that agents can contact a customer
+
+Given I am an agent on queue
+When I call a "customer" at "555-5555" on behalf of my queue
+Then my call is connected with the "customer" at "555-5555"
+```
