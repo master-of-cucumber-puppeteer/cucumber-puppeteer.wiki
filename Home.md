@@ -22,4 +22,5 @@ Then "available" is contained in the class of the element with selector "entity-
 /^I navigate to \"([^\"]*)\"$/
 /^I type \"([^\"]*)\" into \"([^\"]*)\"$/
 /^I click \"([^\"]*)\"$/
+/^\"([^\"]*)\" is contained in the class of the element with selector \"([^\"]*)\"$/
 ```
