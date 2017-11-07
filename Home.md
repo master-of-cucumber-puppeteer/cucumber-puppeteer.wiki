@@ -20,5 +20,6 @@ Then "available" is contained in the class of the element with selector "entity-
 
 ```javascript
 /^I navigate to \"([^\"]*)\"$/
-I type \"([^\"]*)\" into \"([^\"]*)\"$\
+/^I type \"([^\"]*)\" into \"([^\"]*)\"$/
+/^I click \"([^\"]*)\"$/
 ```
