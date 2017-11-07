@@ -2,6 +2,7 @@
 
 ## MVP goal feature 1
 
+```cucumber
 Feature: Purecloud Login
 As a product manager
 I want users to be authenticated before using the product
@@ -13,3 +14,4 @@ When I type myuser into #email
 And I type mypassword into #password
 And I click #btn-login
 Then "available" is contained in the class of the element with selector "entity-mini-card-container"
+```
