@@ -42,6 +42,6 @@ Then my call is connected with the "customer" at "555-5555"
 
 ```javascript
 /^I am an agent on queue$/
-/^I call a \"([^\"]*)\" at \"([^\"]*)\"($| on behalf of my queue$)/
-/^then my call is connected with the \"([^\"]*)\" at \"([^\"]*)\"$/
+/^I call a \"(customer|agent)\" at \"([^\"]*)\"($| on behalf of my queue$)/
+/^then my call is connected with the \"(customer|agent)\" at \"([^\"]*)\"$/
 ```
